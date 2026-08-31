@@ -245,16 +245,6 @@ Real-time monitoring for:
 
 # 🚀 Getting Started
 
-## Clone Repository
-
-```bash
-git clone https://github.com/RohithPariki/Production-RAG-Agent.git
-
-cd Production-RAG-Agent
-```
-
----
-
 ## Configure Environment
 
 Create:
@@ -278,50 +268,6 @@ Configure:
 - Google Gemini API Key
 - PostgreSQL
 - Qdrant
-
----
-
-## Start Backend
-
-```bash
-cd backend
-
-docker compose up --build
-```
-
----
-
-## Start Frontend
-
-```bash
-cd ..
-
-npm install
-
-npm run dev
-```
-
----
-
-Open:
-
-Frontend
-
-```
-http://localhost:3000
-```
-
-Backend
-
-```
-http://localhost:8000
-```
-
-Swagger API
-
-```
-http://localhost:8000/docs
-```
 
 ---
 
